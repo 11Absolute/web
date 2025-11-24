@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой уголок - Книжный магазин</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/gardevoir">
+    <link rel="stylesheet" href="../../static/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <button class="logo-btn">
+            <img src="../../static/images/icon-bookshelf.svg" alt="Логотип" class="logo-icon">
+            <span class="logo-text">
+                <span class="logo-title">Мой уголок</span>
+                <span class="logo-slogan">Здесь время читает вместе с вами</span>
+            </span>
+        </button>
+        <nav class="nav">
+            <a href="#" class="nav-link">Главная</a>
+            <a href="#" class="nav-link">Каталог</a>
+            <a href="#" class="nav-link">Корзина <span class="cart-count">0</span></a>
+            <a href="#" class="nav-link">Войти</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="banner-content">
+                <h1 class="banner-title">Добро пожаловать в мир книг</h1>
+                <p class="banner-subtitle">Откройте для себя лучшие произведения мировой литературы</p>
+                <button class="cta-button">Перейти к каталогу</button>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Популярные книги</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-image"></div>
+                    <h3 class="book-title">Невский проспект</h3>
+                    <p class="book-author">Николай Гоголь</p>
+                    <div class="book-rating">
+                        ⭐⭐⭐⭐⭐ <span class="rating-value">4.8</span>
+                        <span class="reviews-count">(24 отзыва)</span>
+                    </div>
+                    <p class="book-price">500 руб.</p>
+                    <div class="book-actions">
+                        <button class="details-btn">Подробнее</button>
+                        <button class="add-to-cart-btn">В корзину</button>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-image"></div>
+                    <h3 class="book-title">Сага о Винланде</h3>
+                    <p class="book-author">Макото Юкимура</p>
+                    <div class="book-rating">
+                        ⭐⭐⭐⭐☆ <span class="rating-value">4.5</span>
+                        <span class="reviews-count">(18 отзывов)</span>
+                    </div>
+                    <p class="book-price">750 руб.</p>
+                    <div class="book-actions">
+                        <button class="details-btn">Подробнее</button>
+                        <button class="add-to-cart-btn">В корзину</button>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-image"></div>
+                    <h3 class="book-title">Ромео и Джульетта</h3>
+                    <p class="book-author">Уильям Шекспир</p>
+                    <div class="book-rating">
+                        ⭐⭐⭐⭐⭐ <span class="rating-value">4.9</span>
+                        <span class="reviews-count">(31 отзыв)</span>
+                    </div>
+                    <p class="book-price">620 руб.</p>
+                    <div class="book-actions">
+                        <button class="details-btn">Подробнее</button>
+                        <button class="add-to-cart-btn">В корзину</button>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-image"></div>
+                    <h3 class="book-title">Игра престолов</h3>
+                    <p class="book-author">Джордж Мартин</p>
+                    <div class="book-rating">
+                        ⭐⭐⭐⭐☆ <span class="rating-value">4.6</span>
+                        <span class="reviews-count">(42 отзыва)</span>
+                    </div>
+                    <p class="book-price">890 руб.</p>
+                    <div class="book-actions">
+                        <button class="details-btn">Подробнее</button>
+                        <button class="add-to-cart-btn">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-new">
+            <h2 class="section-title">Новинки</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-image"></div>
+                    <h3 class="book-title">Последнее королевство</h3>
+                    <p class="book-author">Бернард Корнуэлл</p>
+                    <div class="book-rating">
+                        ⭐⭐⭐☆☆ <span class="rating-value">3.8</span>
+                        <span class="reviews-count">(7 отзывов)</span>
+                    </div>
+                    <p class="book-price">450 руб.</p>
+                    <div class="book-actions">
+                        <button class="details-btn">Подробнее</button>
+                        <button class="add-to-cart-btn">В корзину</button>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-image"></div>
+                    <h3 class="book-title">Тень ветра</h3>
+                    <p class="book-author">Карлос Руис Сафон</p>
+                    <div class="book-rating">
+                        ⭐⭐⭐⭐☆ <span class="rating-value">4.4</span>
+                        <span class="reviews-count">(12 отзывов)</span>
+                    </div>
+                    <p class="book-price">550 руб.</p>
+                    <div class="book-actions">
+                        <button class="details-btn">Подробнее</button>
+                        <button class="add-to-cart-btn">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Категории книг</h2>
+            <div class="categories-grid">
+                <div class="category-card">Фантастика</div>
+                <div class="category-card">Детективы</div>
+                <div class="category-card">Романы</div>
+                <div class="category-card">Бизнес</div>
+                <div class="category-card">Манга</div>
+                <div class="category-card">Детские</div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 Мой уголок. Все права защищены.</p>
+            <div class="footer-links">
+                <a href="#">О нас</a>
+                <a href="#">Контакты</a>
+                <a href="#">Доставка</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
